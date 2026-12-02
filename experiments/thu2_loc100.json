@@ -1,0 +1,14 @@
+{
+  "note": "Thu nghiem 2: Giam xuong 100 anh synthetic, chi chon anh ban ngay (night=0) khop anh that va loai 39 anh loi che khuat/capo qua synth_exclude.txt de giam nhieu nhan.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

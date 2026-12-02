@@ -1,0 +1,29 @@
+{
+  "note": "Thu nghiem 5 (Ket hop toi uu): Lap anh that 4 lan (120 luot) can bang voi 80 anh synth sach + ban sao FDA/paste, ket hop fliplr/scale/mosaic, imgsz 640 va 800 buoc.",
+  "real": 4,
+  "synth": {
+    "count": 80,
+    "night": 0,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.35,
+    "hsv_v": 0.25,
+    "translate": 0.1,
+    "scale": 0.45,
+    "mosaic": 0.6
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_car": 2,
+    "paste_person": 1,
+    "jpeg": 20
+  },
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 10
+}

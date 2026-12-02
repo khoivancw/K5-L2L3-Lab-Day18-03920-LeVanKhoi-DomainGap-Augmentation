@@ -2,9 +2,9 @@
 
 Giữ đúng bốn mục dưới đây. Mỗi mục cần ít nhất 80 ký tự văn xuôi. Bảng, tiêu đề và dòng gợi ý không được tính. Thay các dấu `…` ở chỗ cần điền.
 
-Mã số: …
-Link fork GitHub: …
-Nơi train và thiết bị (CPU/GPU): …
+Mã số: 03920
+Link fork GitHub: https://github.com/khoivancw/K5-L2L3-Lab-Day18-03920-LeVanKhoi-DomainGap-Augmentation
+Nơi train và thiết bị (CPU/GPU): Google Colab (GPU T4)
 
 ## 1. Dữ liệu và rà nhãn
 

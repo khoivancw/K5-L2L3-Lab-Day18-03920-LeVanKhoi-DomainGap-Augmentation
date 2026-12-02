@@ -1,0 +1,21 @@
+{
+  "note": "Thu nghiem 3 (Augmentation don gian): Tu thu2_loc100, chi bat lat ngang fliplr, thu phong scale, dich translate va chinh mau HSV nhe de tang da dang vi tri va anh sang.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.35,
+    "hsv_v": 0.25,
+    "translate": 0.1,
+    "scale": 0.4
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
