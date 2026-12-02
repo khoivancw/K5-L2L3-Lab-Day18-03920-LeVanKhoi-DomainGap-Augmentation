@@ -1,6 +1,6 @@
 # Báo cáo Day 18
 
-Mã số: 03920
+Mã số: 03290
 Link fork GitHub: https://github.com/khoivancw/K5-L2L3-Lab-Day18-03920-LeVanKhoi-DomainGap-Augmentation
 Nơi train và thiết bị (CPU/GPU): Google Colab (GPU T4)
 
