@@ -1,0 +1,91 @@
+{
+  "name": "thu4_aug_nang_cao",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thu nghiem 4 (Augmentation nang cao): Tu thu2_loc100, thu doi phong cach mau FDA tu real_train, dan them car/person co nho quanh chan troi va bat mosaic de bat vat nho.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "mosaic": 0.6
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda",
+      "paste_car": 2,
+      "paste_person": 1,
+      "jpeg": 20
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "cpu",
+  "train_seconds": 250,
+  "labels": "4d6756895beb",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 35,
+        "tp": 13,
+        "fp": 4,
+        "ap50": 61.6,
+        "recall": 37.1,
+        "precision": 76.5
+      },
+      "car": {
+        "support": 91,
+        "tp": 60,
+        "fp": 14,
+        "ap50": 72.6,
+        "recall": 65.9,
+        "precision": 81.1
+      },
+      "all": {
+        "support": 126,
+        "tp": 73,
+        "fp": 18,
+        "ap50": 67.1,
+        "recall": 57.9,
+        "precision": 80.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 2,
+        "ap50": 99.7,
+        "recall": 100.0,
+        "precision": 92.9
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 3,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 94.1
+      }
+    }
+  }
+}

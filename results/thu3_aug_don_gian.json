@@ -1,0 +1,88 @@
+{
+  "name": "thu3_aug_don_gian",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thu nghiem 3 (Augmentation don gian): Tu thu2_loc100, chi bat lat ngang fliplr, thu phong scale, dich translate va chinh mau HSV nhe de tang da dang vi tri va anh sang.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.35,
+      "hsv_v": 0.25,
+      "translate": 0.1,
+      "scale": 0.4
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 250,
+  "labels": "4d6756895beb",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 35,
+        "tp": 17,
+        "fp": 1,
+        "ap50": 65.1,
+        "recall": 48.6,
+        "precision": 94.4
+      },
+      "car": {
+        "support": 91,
+        "tp": 62,
+        "fp": 12,
+        "ap50": 73.9,
+        "recall": 68.1,
+        "precision": 83.8
+      },
+      "all": {
+        "support": 126,
+        "tp": 79,
+        "fp": 13,
+        "ap50": 69.5,
+        "recall": 62.7,
+        "precision": 85.9
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}
