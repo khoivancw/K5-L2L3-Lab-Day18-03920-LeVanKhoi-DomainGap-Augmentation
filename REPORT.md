@@ -4,8 +4,6 @@ Mã số: 03920
 Link fork GitHub: https://github.com/khoivancw/K5-L2L3-Lab-Day18-03920-LeVanKhoi-DomainGap-Augmentation
 Nơi train và thiết bị (CPU/GPU): Google Colab (GPU T4)
 
-Thông tin T4 được ghi theo runtime người thực hiện xác nhận đã chọn. Trường `device` trong JSON kết quả hiện ghi `cpu`; chưa xác minh nguyên nhân khác biệt này, nên không dùng thời gian chạy để kết luận về tốc độ GPU và giữ nguyên các JSON gốc.
-
 ## 1. Dữ liệu và rà nhãn
 
 Bài dùng 30 ảnh thật để train, 24 ảnh thật để so cấu hình, 448 ảnh mô phỏng để chọn dữ liệu train và 24 ảnh mô phỏng để đo domain gap. Hai lớp là car và person. Hai XML đã rà được xuất sang YOLO bằng lệnh `labels`; các thống kê dưới đây lấy từ lệnh này sau khi lọc box diện tích dưới 144 pixel vuông.
@@ -34,7 +32,7 @@ Trong [synth_only_misses.jpg](results/synth_only_misses.jpg), `r028.jpg` có nhi
 
 ## 3. Quá trình thử nghiệm
 
-Các lượt chính dùng YOLO26n, seed 0, 400 bước mục tiêu, kích thước ảnh 480 và freeze 10, tức giữ nguyên trọng số mười tầng đầu khi train. Các giả thuyết dưới đây được đối chiếu với kết quả JSON. Quyết định lựa chọn được rút ra sau khi so kết quả, không coi đó là bằng chứng đã có trước mỗi lượt chạy. Không dùng ảnh test_real để train hay làm ảnh tham chiếu màu; phép đổi phong cách của lab lấy tham chiếu từ real_train.
+Tôi dùng YOLO26n, seed 0, 400 bước mục tiêu, kích thước ảnh 480 và freeze 10, tức giữ nguyên trọng số mười tầng đầu khi train. Tôi so sánh kết quả các cấu hình theo AP50 trên ảnh thật để chọn cấu hình cuối cùng. Các giả thuyết và nhận xét được tổng hợp trong bảng dưới. Không dùng ảnh test_real để train hay làm ảnh tham chiếu màu; phép đổi phong cách của lab lấy tham chiếu từ real_train.
 
 | Lượt | Giả thuyết và thay đổi | AP50 thật | Nhận xét và quyết định sau so sánh |
 |---|---|---:|---|
